@@ -22,6 +22,15 @@ My research interests lie in LLM Spatial Intelligence, Multimodal Perception, an
 </div>
 
 <div style="display: flex; flex-direction: row; align-items: center; margin-top: 5px; margin-bottom: 1em;">
+  <img src="/images/paper/hni.png" style="width: 36%; margin-right: 20px;" />
+  <div>
+    A Graphical Framework for Knowledge Exchange Between Humans and Neural Networks<br>
+    <i>Wanrong Zheng</i>, <a href="https://gyhandy.github.io/">Yunhao Ge</a>, Xingrui Wang, Di Wu, Zhi Xu, Ziyan Wu, <a href="http://ilab.usc.edu/itti/">Laurent Itti</a><br>
+    <i>Journal of Imaging 2026</i>
+  </div>
+</div>
+
+<div style="display: flex; flex-direction: row; align-items: center; margin-top: 5px; margin-bottom: 1em;">
   <img src="/images/paper/gaitstr.png" style="width: 36%; margin-right: 20px;" />
   <div>
     GaitSTR: Gait Recognition with Sequential Two-stream Refinement<br>
