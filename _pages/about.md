@@ -39,15 +39,6 @@ My research interests lie in LLM Spatial Intelligence, Multimodal Perception, an
   </div>
 </div>
 
-<div style="display: flex; flex-direction: row; align-items: center; margin-top: 5px; margin-bottom: 1em;">
-  <img src="/images/paper/gaitref.png" style="width: 36%; margin-right: 20px;" />
-  <div>
-    GaitRef: Gait Recognition with Refined Sequential Skeletons<br>
-    <a href="https://haidongz-usc.github.io/">Haidong Zhu</a>*, <i>Wanrong Zheng</i>*, <a href="https://zhaohengz.github.io/">Zhaoheng Zheng</a>, <a href="https://sites.usc.edu/iris-cvlab/professor-ram-nevatia/">Ram Nevatia</a><br>
-    <i>IJCB 2023 <span style="color:red">Oral</span></i> [<a href="https://arxiv.org/abs/2304.07916">Paper</a>] [<a href="https://github.com/haidongz-usc/GaitRef">Code</a>]
-  </div>
-</div>
-
 ## Awards
 <span style="color:red">1st</span> on [MS1M](https://arxiv.org/abs/1607.08221) dataset in _ICCV 2021_ [Masked Face Recognition Challenge](https://arxiv.org/abs/2108.08191) out of 136 teams. <br>
 <span style="color:red">2nd</span> on [Glint360k](https://paperswithcode.com/dataset/glint360k) dataset in _ICCV 2021_ [Masked Face Recognition Challenge](https://arxiv.org/abs/2108.08191) out of 86 teams.
