@@ -6,7 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a third-year Ph.D. student in Computer Science at the University of Southern California, advised by Prof. [Laurent Itti](http://ilab.usc.edu/itti/). Previously, I had the privilege of working with Prof. [Ram Nevatia](https://sites.usc.edu/iris-cvlab/professor-ram-nevatia/).
+I am a third-year Ph.D. candidate in Computer Science at the University of Southern California, advised by Prof. [Laurent Itti](http://ilab.usc.edu/itti/). Previously, I had the privilege of working with Prof. [Ram Nevatia](https://sites.usc.edu/iris-cvlab/professor-ram-nevatia/).
 
 My research interests lie in LLM Spatial Intelligence, Multimodal Perception, and Human-AI Knowledge Exchange.
 
