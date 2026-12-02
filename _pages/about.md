@@ -75,7 +75,7 @@ Research Intern. Dec. 2017 – Jun. 2018
 ## Academic Service
 Conference Reviewer: CVPR 2026, ECCV 2026, NeurIPS 2026, AISTATS 2026-2027
 
-Journal Reviewer: IEEE Transactions on Pattern Analysis and Machine Intelligence, IEEE Transactions on Multimedia, IEEE Transactions on Cognitive and Developmental Systems, International Journal of Computer Vision
+Journal Reviewer: IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), International Journal of Computer Vision (IJCV), IEEE Transactions on Multimedia (TMM), IEEE Transactions on Cognitive and Developmental Systems (TCDS)
 ## Miscellaneous
 I am a huge anime and movie fan — over 1,000 films and counting. During breaks, I also love traveling and exploring new places.
 
