@@ -26,7 +26,7 @@ My research interests lie in LLM Spatial Intelligence, Multimodal Perception, an
   <div>
     A Graphical Framework for Knowledge Exchange Between Humans and Neural Networks<br>
     <i>Wanrong Zheng</i>, <a href="https://gyhandy.github.io/">Yunhao Ge</a>, <a href="https://xingruiwang.github.io/">Xingrui Wang</a>, <a href="https://scholar.google.com/citations?user=5OaDlK8AAAAJ">Di Wu</a>, <a href="https://scholar.google.com/citations?user=NXUbfLYAAAAJ">Zhi Xu</a>, <a href="https://wuziyan.com/">Ziyan Wu</a>, <a href="http://ilab.usc.edu/itti/">Laurent Itti</a><br>
-    <i>Journal of Imaging 2026</i> [<a href="https://github.com/ZoeyZheng0/HumanNetworkInterface">Code</a>]
+    <i>Journal of Imaging 2026</i> [<a href="https://www.mdpi.com/2313-433X/12/12/622">Paper</a>] [<a href="https://github.com/ZoeyZheng0/HumanNetworkInterface">Code</a>]
   </div>
 </div>
 
