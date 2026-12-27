@@ -110,14 +110,14 @@ details.misc-fold ul { margin: 0.2em 0 0.4em; list-style: none; padding-left: 0;
       <ul>
         <li><a href="https://www.imdb.com/title/tt0137523/">Fight Club</a></li>
         <li><a href="https://www.imdb.com/title/tt6751668/">Parasite</a> (기생충)</li>
-        <li><a href="https://www.imdb.com/title/tt0083658/">Blade Runner</a></li>
         <li><a href="https://www.imdb.com/title/tt11219254/">We Made a Beautiful Bouquet</a> (花束みたいな恋をした)</li>
-        <li><a href="https://www.imdb.com/title/tt0112471/">Before Sunrise</a></li>
+        <li><a href="https://www.imdb.com/title/tt0083658/">Blade Runner</a></li>
         <li><a href="https://www.imdb.com/title/tt0468569/">The Dark Knight</a></li>
+        <li><a href="https://www.imdb.com/title/tt0112471/">Before Sunrise</a></li>
         <li><a href="https://www.imdb.com/title/tt0338013/">Eternal Sunshine of the Spotless Mind</a></li>
-        <li><a href="https://www.imdb.com/title/tt0062622/">2001: A Space Odyssey</a></li>
         <li><a href="https://www.imdb.com/title/tt0075686/">Annie Hall</a></li>
         <li><a href="https://www.imdb.com/title/tt0266697/">Kill Bill: Vol. 1</a></li>
+        <li><a href="https://www.imdb.com/title/tt0062622/">2001: A Space Odyssey</a></li>
       </ul>
     </div>
   </div>
